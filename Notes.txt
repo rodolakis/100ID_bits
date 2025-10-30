@@ -1,0 +1,63 @@
+
+
+0.5: from instrument.startup import * (missing .startup)
+0.5: sim_rel_scan_plan() not sim_rel_scan()
+    Got an error:
+    ConnectionTimeoutError: Failed to connect to S-DCCT:CurrentM within 5.00 sec
+    => Commented out devices_aps_only.yml/apstools.devices...
+    Scan worked but from instrument.startup import * was giving an error 
+    => comment it out from startup.py
+    
+1.1: podman: does it matter where you are to run the command?
+1.2: ./scripts/start_demo_iocs.sh => No such file or directory
+    => my script directory only ocontains my_instrument_qs_host.sh; I downloaded the file from the bits_training repo
+1.3: device analysis: tells me my adsim is disconnected even though podman ps shows it up (and I can caget)
+    device inventory: mine looks different
+Troubleshooting/missing command: conda activat bits_env (not BITS_demo)
+
+2.3: cd src/my_instrument/configs (not cd src)
+2.4: TypeError: EpicsSignalRO.__init__() missing 1 required positional argument: 'read_pv'
+    => comment out Support and monitoring devices and User calculations
+2.5: remove Test baseline devices
+2.6: Error with bp.count([scaler1],...); same error with simdet; connectivity fine for both (simdet.connected = True and scaler1.connected = True)
+
+Troubleshooting:
+2.1: exit ipython to set EPICS environment: export EPICS_CA_AUTO_ADDR_LIST=YES
+2.2: navigate to src/my_instrument first
+
+Best Practices:
+1: sample_stage_x (not sample_stage.x)
+3: separate (not seperate)
+
+Commit: 
+- no scripts/test_devices.py to commit
+- Include device testing script?
+
+
+
+
+Traceback (most recent call last):
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/apsbits/core/instrument_init.py", line 111, in make_devices
+    asyncio.run(
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/asyncio/base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/apsbits/core/instrument_init.py", line 153, in guarneri_namespace_loader
+    instrument.load(yaml_device_file)
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/guarneri/instrument.py", line 485, in load
+    devices = self.make_devices(device_defns, fake=fake)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/guarneri/instrument.py", line 239, in make_devices
+    device = self.make_device(
+             ^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/guarneri/instrument.py", line 326, in make_device
+    result = Klass(**kwargs)
+             ^^^^^^^^^^^^^^^
+TypeError: EpicsSignalRO.__init__() missing 1 required positional argument: 'read_pv'
+I Thu-13:20:41.394: Adding marked objects to 'baseline' stream.

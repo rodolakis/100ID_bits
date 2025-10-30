@@ -1,0 +1,23 @@
+
+📊 IOC Status (as of 2025-10-30 13:03:28):
+   adsim IOC: ✅ Running
+   gp IOC:    ✅ Running
+
+🔧 Motors Found: 20
+   - gp:m1: motor 1
+   - gp:m2: motor 2
+   - gp:m3: motor 3
+   ... and 17 more
+
+🔍 Detectors Found:
+   Scalers: 3
+   - gp:scaler1: Scaler 1
+   - gp:scaler2: Scaler 2
+   - gp:scaler3: Scaler 3
+   Area Detectors: 1
+   - adsim:: Simulated Area Detector
+
+⚙️  Support Devices:
+   Calculations: 10
+   Transforms:   10
+   Statistics:   2

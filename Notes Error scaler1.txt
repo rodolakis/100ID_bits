@@ -1,0 +1,589 @@
+In [9]: RE(bp.count([scaler1], num=1, delay=1))
+
+
+Transient Scan ID: 2     Time: 2025-10-30 18:03:29
+Persistent Unique Scan ID: 'e78dcebd-8921-4f2f-aeb0-4db82b6c7631'
+E Thu-18:03:29.187: Run aborted
+Traceback (most recent call last):
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py", line 1610, in _run
+    msg = self._plan_stack[-1].send(resp)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/apstools/plans/labels_to_streams.py", line 242, in label_stream_wrapper
+    return (yield from bpp.plan_mutator(plan, action[when.value]))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 188, in plan_mutator
+    raise ex
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 141, in plan_mutator
+    msg = plan_stack[-1].send(ret)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 1399, in __call__
+    return (yield from plan)
+            ^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 1252, in baseline_wrapper
+    return (yield from plan_mutator(plan, insert_baseline))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 188, in plan_mutator
+    raise ex
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 141, in plan_mutator
+    msg = plan_stack[-1].send(ret)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 863, in monitor_during_wrapper
+    return (yield from plan2)
+            ^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 188, in plan_mutator
+    raise ex
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 141, in plan_mutator
+    msg = plan_stack[-1].send(ret)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 188, in plan_mutator
+    raise ex
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 141, in plan_mutator
+    msg = plan_stack[-1].send(ret)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 925, in fly_during_wrapper
+    return (yield from plan2)
+            ^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 188, in plan_mutator
+    raise ex
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 141, in plan_mutator
+    msg = plan_stack[-1].send(ret)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 188, in plan_mutator
+    raise ex
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 141, in plan_mutator
+    msg = plan_stack[-1].send(ret)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/plans.py", line 129, in count
+    return (yield from inner_count())
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py", line 1279, in dec_inner
+    return (yield from plan)
+            ^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 1013, in stage_wrapper
+    return (yield from finalize_wrapper(inner(), unstage_devices()))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 548, in finalize_wrapper
+    ret = yield from plan
+          ^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 1011, in inner
+    return (yield from plan)
+            ^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py", line 1279, in dec_inner
+    return (yield from plan)
+            ^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 362, in run_wrapper
+    rs_uid = yield from open_run(md)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py", line 1975, in __iter__
+    return (yield from self._iter)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/plan_stubs.py", line 1366, in open_run
+    return (yield Msg("open_run", **(md or {})))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 96, in plan_mutator
+    msg = plan_stack[-1].throw(exception)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py", line 213, in single_gen
+    return (yield msg)
+            ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 213, in plan_mutator
+    inner_ret = yield msg
+                ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 213, in plan_mutator
+    inner_ret = yield msg
+                ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 96, in plan_mutator
+    msg = plan_stack[-1].throw(exception)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py", line 213, in single_gen
+    return (yield msg)
+            ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 213, in plan_mutator
+    inner_ret = yield msg
+                ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 213, in plan_mutator
+    inner_ret = yield msg
+                ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 96, in plan_mutator
+    msg = plan_stack[-1].throw(exception)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 1226, in head
+    yield from declare_stream(*devices, name=name)
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py", line 1975, in __iter__
+    return (yield from self._iter)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/plan_stubs.py", line 88, in declare_stream
+    return (yield Msg("declare_stream", None, *separate_devices(objs), name=name, collect=collect))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 213, in plan_mutator
+    inner_ret = yield msg
+                ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 213, in plan_mutator
+    inner_ret = yield msg
+                ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py", line 1677, in _run
+    new_response = await coro(msg)
+                   ^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py", line 1966, in _declare_stream
+    return await current_run.declare_stream(msg)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/bundlers.py", line 296, in declare_stream
+    return await self._prepare_stream(stream_name, objs_dks)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/bundlers.py", line 227, in _prepare_stream
+    self._descriptors[desc_key] = self._compose_descriptor(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/event_model/__init__.py", line 2496, in __call__
+    schema_validators[DocumentNames.descriptor].validate(doc)
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/jsonschema/validators.py", line 451, in validate
+    raise error
+jsonschema.exceptions.ValidationError: '' does not match any of the regexes: '^([^./]+)$'
+
+Failed validating 'additionalProperties' in schema['patternProperties']['^([^./]+)$']:
+    {'title': 'DataType',
+     'patternProperties': {'^([^./]+)$': {'$ref': '#/$defs/DataType'}},
+     'additionalProperties': False}
+
+On instance['data_keys']:
+    {'': {'source': 'PV:gp:scaler2.S32',
+          'dtype': 'number',
+          'shape': [],
+          'units': '',
+          'lower_ctrl_limit': 0.0,
+          'upper_ctrl_limit': 0.0,
+          'precision': 0,
+          'object_name': 'scaler2'},
+     'scaler2_time': {'source': 'PV:gp:scaler2.T',
+                      'dtype': 'number',
+                      'shape': [],
+                      'units': '',
+                      'lower_ctrl_limit': 0.0,
+                      'upper_ctrl_limit': 0.0,
+                      'precision': 3,
+                      'object_name': 'scaler2'}}
+
+
+
+Traceback (most recent call last):
+  Cell In[9], line 1
+    RE(bp.count([scaler1], num=1, delay=1))
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py:976 in __call__
+    plan_return = self._resume_task(init_func=_build_task)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py:1121 in _resume_task
+    raise exc
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py:1756 in _run
+    raise err
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py:1610 in _run
+    msg = self._plan_stack[-1].send(resp)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/apstools/plans/labels_to_streams.py:242 in label_stream_wrapper
+    return (yield from bpp.plan_mutator(plan, action[when.value]))
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:188 in plan_mutator
+    raise ex
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:141 in plan_mutator
+    msg = plan_stack[-1].send(ret)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:1399 in __call__
+    return (yield from plan)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:1252 in baseline_wrapper
+    return (yield from plan_mutator(plan, insert_baseline))
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:188 in plan_mutator
+    raise ex
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:141 in plan_mutator
+    msg = plan_stack[-1].send(ret)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:863 in monitor_during_wrapper
+    return (yield from plan2)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:188 in plan_mutator
+    raise ex
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:141 in plan_mutator
+    msg = plan_stack[-1].send(ret)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:188 in plan_mutator
+    raise ex
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:141 in plan_mutator
+    msg = plan_stack[-1].send(ret)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:925 in fly_during_wrapper
+    return (yield from plan2)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:188 in plan_mutator
+    raise ex
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:141 in plan_mutator
+    msg = plan_stack[-1].send(ret)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:188 in plan_mutator
+    raise ex
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:141 in plan_mutator
+    msg = plan_stack[-1].send(ret)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/plans.py:129 in count
+    return (yield from inner_count())
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py:1279 in dec_inner
+    return (yield from plan)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:1013 in stage_wrapper
+    return (yield from finalize_wrapper(inner(), unstage_devices()))
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:548 in finalize_wrapper
+    ret = yield from plan
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:1011 in inner
+    return (yield from plan)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py:1279 in dec_inner
+    return (yield from plan)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:362 in run_wrapper
+    rs_uid = yield from open_run(md)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py:1975 in __iter__
+    return (yield from self._iter)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/plan_stubs.py:1366 in open_run
+    return (yield Msg("open_run", **(md or {})))
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:96 in plan_mutator
+    msg = plan_stack[-1].throw(exception)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py:213 in single_gen
+    return (yield msg)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:213 in plan_mutator
+    inner_ret = yield msg
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:213 in plan_mutator
+    inner_ret = yield msg
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:96 in plan_mutator
+    msg = plan_stack[-1].throw(exception)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py:213 in single_gen
+    return (yield msg)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:213 in plan_mutator
+    inner_ret = yield msg
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:213 in plan_mutator
+    inner_ret = yield msg
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:96 in plan_mutator
+    msg = plan_stack[-1].throw(exception)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:1226 in head
+    yield from declare_stream(*devices, name=name)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py:1975 in __iter__
+    return (yield from self._iter)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/plan_stubs.py:88 in declare_stream
+    return (yield Msg("declare_stream", None, *separate_devices(objs), name=name, collect=collect))
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:213 in plan_mutator
+    inner_ret = yield msg
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:213 in plan_mutator
+    inner_ret = yield msg
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py:1677 in _run
+    new_response = await coro(msg)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py:1966 in _declare_stream
+    return await current_run.declare_stream(msg)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/bundlers.py:296 in declare_stream
+    return await self._prepare_stream(stream_name, objs_dks)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/bundlers.py:227 in _prepare_stream
+    self._descriptors[desc_key] = self._compose_descriptor(
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/event_model/__init__.py:2496 in __call__
+    schema_validators[DocumentNames.descriptor].validate(doc)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/jsonschema/validators.py:451 in validate
+    raise error
+ValidationError: '' does not match any of the regexes: '^([^./]+)$'
+
+Failed validating 'additionalProperties' in schema['patternProperties']['^([^./]+)$']:
+    {'title': 'DataType',
+     'patternProperties': {'^([^./]+)$': {'$ref': '#/$defs/DataType'}},
+     'additionalProperties': False}
+
+On instance['data_keys']:
+    {'': {'source': 'PV:gp:scaler2.S32',
+          'dtype': 'number',
+          'shape': [],
+          'units': '',
+          'lower_ctrl_limit': 0.0,
+          'upper_ctrl_limit': 0.0,
+          'precision': 0,
+          'object_name': 'scaler2'},
+     'scaler2_time': {'source': 'PV:gp:scaler2.T',
+                      'dtype': 'number',
+                      'shape': [],
+                      'units': '',
+                      'lower_ctrl_limit': 0.0,
+                      'upper_ctrl_limit': 0.0,
+                      'precision': 3,
+                      'object_name': 'scaler2'}}
+
+In [9]: RE(bp.count([scaler1], num=1, delay=1))
+
+
+Transient Scan ID: 2     Time: 2025-10-30 18:03:29
+Persistent Unique Scan ID: 'e78dcebd-8921-4f2f-aeb0-4db82b6c7631'
+E Thu-18:03:29.187: Run aborted
+Traceback (most recent call last):
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py", line 1610, in _run
+    msg = self._plan_stack[-1].send(resp)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/apstools/plans/labels_to_streams.py", line 242, in label_stream_wrapper
+    return (yield from bpp.plan_mutator(plan, action[when.value]))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 188, in plan_mutator
+    raise ex
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 141, in plan_mutator
+    msg = plan_stack[-1].send(ret)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 1399, in __call__
+    return (yield from plan)
+            ^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 1252, in baseline_wrapper
+    return (yield from plan_mutator(plan, insert_baseline))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 188, in plan_mutator
+    raise ex
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 141, in plan_mutator
+    msg = plan_stack[-1].send(ret)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 863, in monitor_during_wrapper
+    return (yield from plan2)
+            ^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 188, in plan_mutator
+    raise ex
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 141, in plan_mutator
+    msg = plan_stack[-1].send(ret)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 188, in plan_mutator
+    raise ex
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 141, in plan_mutator
+    msg = plan_stack[-1].send(ret)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 925, in fly_during_wrapper
+    return (yield from plan2)
+            ^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 188, in plan_mutator
+    raise ex
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 141, in plan_mutator
+    msg = plan_stack[-1].send(ret)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 188, in plan_mutator
+    raise ex
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 141, in plan_mutator
+    msg = plan_stack[-1].send(ret)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/plans.py", line 129, in count
+    return (yield from inner_count())
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py", line 1279, in dec_inner
+    return (yield from plan)
+            ^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 1013, in stage_wrapper
+    return (yield from finalize_wrapper(inner(), unstage_devices()))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 548, in finalize_wrapper
+    ret = yield from plan
+          ^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 1011, in inner
+    return (yield from plan)
+            ^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py", line 1279, in dec_inner
+    return (yield from plan)
+            ^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 362, in run_wrapper
+    rs_uid = yield from open_run(md)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py", line 1975, in __iter__
+    return (yield from self._iter)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/plan_stubs.py", line 1366, in open_run
+    return (yield Msg("open_run", **(md or {})))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 96, in plan_mutator
+    msg = plan_stack[-1].throw(exception)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py", line 213, in single_gen
+    return (yield msg)
+            ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 213, in plan_mutator
+    inner_ret = yield msg
+                ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 213, in plan_mutator
+    inner_ret = yield msg
+                ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 96, in plan_mutator
+    msg = plan_stack[-1].throw(exception)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py", line 213, in single_gen
+    return (yield msg)
+            ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 213, in plan_mutator
+    inner_ret = yield msg
+                ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 213, in plan_mutator
+    inner_ret = yield msg
+                ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 96, in plan_mutator
+    msg = plan_stack[-1].throw(exception)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 1226, in head
+    yield from declare_stream(*devices, name=name)
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py", line 1975, in __iter__
+    return (yield from self._iter)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/plan_stubs.py", line 88, in declare_stream
+    return (yield Msg("declare_stream", None, *separate_devices(objs), name=name, collect=collect))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 213, in plan_mutator
+    inner_ret = yield msg
+                ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py", line 213, in plan_mutator
+    inner_ret = yield msg
+                ^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py", line 1677, in _run
+    new_response = await coro(msg)
+                   ^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py", line 1966, in _declare_stream
+    return await current_run.declare_stream(msg)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/bundlers.py", line 296, in declare_stream
+    return await self._prepare_stream(stream_name, objs_dks)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/bluesky/bundlers.py", line 227, in _prepare_stream
+    self._descriptors[desc_key] = self._compose_descriptor(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/event_model/__init__.py", line 2496, in __call__
+    schema_validators[DocumentNames.descriptor].validate(doc)
+  File "/home/beams/RODOLAKIS/.conda/envs/bits/lib/python3.11/site-packages/jsonschema/validators.py", line 451, in validate
+    raise error
+jsonschema.exceptions.ValidationError: '' does not match any of the regexes: '^([^./]+)$'
+
+Failed validating 'additionalProperties' in schema['patternProperties']['^([^./]+)$']:
+    {'title': 'DataType',
+     'patternProperties': {'^([^./]+)$': {'$ref': '#/$defs/DataType'}},
+     'additionalProperties': False}
+
+On instance['data_keys']:
+    {'': {'source': 'PV:gp:scaler2.S32',
+          'dtype': 'number',
+          'shape': [],
+          'units': '',
+          'lower_ctrl_limit': 0.0,
+          'upper_ctrl_limit': 0.0,
+          'precision': 0,
+          'object_name': 'scaler2'},
+     'scaler2_time': {'source': 'PV:gp:scaler2.T',
+                      'dtype': 'number',
+                      'shape': [],
+                      'units': '',
+                      'lower_ctrl_limit': 0.0,
+                      'upper_ctrl_limit': 0.0,
+                      'precision': 3,
+                      'object_name': 'scaler2'}}
+
+
+
+Traceback (most recent call last):
+  Cell In[9], line 1
+    RE(bp.count([scaler1], num=1, delay=1))
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py:976 in __call__
+    plan_return = self._resume_task(init_func=_build_task)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py:1121 in _resume_task
+    raise exc
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py:1756 in _run
+    raise err
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py:1610 in _run
+    msg = self._plan_stack[-1].send(resp)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/apstools/plans/labels_to_streams.py:242 in label_stream_wrapper
+    return (yield from bpp.plan_mutator(plan, action[when.value]))
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:188 in plan_mutator
+    raise ex
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:141 in plan_mutator
+    msg = plan_stack[-1].send(ret)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:1399 in __call__
+    return (yield from plan)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:1252 in baseline_wrapper
+    return (yield from plan_mutator(plan, insert_baseline))
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:188 in plan_mutator
+    raise ex
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:141 in plan_mutator
+    msg = plan_stack[-1].send(ret)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:863 in monitor_during_wrapper
+    return (yield from plan2)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:188 in plan_mutator
+    raise ex
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:141 in plan_mutator
+    msg = plan_stack[-1].send(ret)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:188 in plan_mutator
+    raise ex
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:141 in plan_mutator
+    msg = plan_stack[-1].send(ret)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:925 in fly_during_wrapper
+    return (yield from plan2)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:188 in plan_mutator
+    raise ex
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:141 in plan_mutator
+    msg = plan_stack[-1].send(ret)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:188 in plan_mutator
+    raise ex
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:141 in plan_mutator
+    msg = plan_stack[-1].send(ret)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/plans.py:129 in count
+    return (yield from inner_count())
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py:1279 in dec_inner
+    return (yield from plan)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:1013 in stage_wrapper
+    return (yield from finalize_wrapper(inner(), unstage_devices()))
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:548 in finalize_wrapper
+    ret = yield from plan
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:1011 in inner
+    return (yield from plan)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py:1279 in dec_inner
+    return (yield from plan)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:362 in run_wrapper
+    rs_uid = yield from open_run(md)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py:1975 in __iter__
+    return (yield from self._iter)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/plan_stubs.py:1366 in open_run
+    return (yield Msg("open_run", **(md or {})))
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:96 in plan_mutator
+    msg = plan_stack[-1].throw(exception)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py:213 in single_gen
+    return (yield msg)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:213 in plan_mutator
+    inner_ret = yield msg
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:213 in plan_mutator
+    inner_ret = yield msg
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:96 in plan_mutator
+    msg = plan_stack[-1].throw(exception)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py:213 in single_gen
+    return (yield msg)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:213 in plan_mutator
+    inner_ret = yield msg
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:213 in plan_mutator
+    inner_ret = yield msg
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:96 in plan_mutator
+    msg = plan_stack[-1].throw(exception)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:1226 in head
+    yield from declare_stream(*devices, name=name)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/utils/__init__.py:1975 in __iter__
+    return (yield from self._iter)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/plan_stubs.py:88 in declare_stream
+    return (yield Msg("declare_stream", None, *separate_devices(objs), name=name, collect=collect))
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:213 in plan_mutator
+    inner_ret = yield msg
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/preprocessors.py:213 in plan_mutator
+    inner_ret = yield msg
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py:1677 in _run
+    new_response = await coro(msg)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/run_engine.py:1966 in _declare_stream
+    return await current_run.declare_stream(msg)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/bundlers.py:296 in declare_stream
+    return await self._prepare_stream(stream_name, objs_dks)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/bluesky/bundlers.py:227 in _prepare_stream
+    self._descriptors[desc_key] = self._compose_descriptor(
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/event_model/__init__.py:2496 in __call__
+    schema_validators[DocumentNames.descriptor].validate(doc)
+  File ~/.conda/envs/bits/lib/python3.11/site-packages/jsonschema/validators.py:451 in validate
+    raise error
+ValidationError: '' does not match any of the regexes: '^([^./]+)$'
+
+Failed validating 'additionalProperties' in schema['patternProperties']['^([^./]+)$']:
+    {'title': 'DataType',
+     'patternProperties': {'^([^./]+)$': {'$ref': '#/$defs/DataType'}},
+     'additionalProperties': False}
+
+On instance['data_keys']:
+    {'': {'source': 'PV:gp:scaler2.S32',
+          'dtype': 'number',
+          'shape': [],
+          'units': '',
+          'lower_ctrl_limit': 0.0,
+          'upper_ctrl_limit': 0.0,
+          'precision': 0,
+          'object_name': 'scaler2'},
+     'scaler2_time': {'source': 'PV:gp:scaler2.T',
+                      'dtype': 'number',
+                      'shape': [],
+                      'units': '',
+                      'lower_ctrl_limit': 0.0,
+                      'upper_ctrl_limit': 0.0,
+                      'precision': 3,
+                      'object_name': 'scaler2'}}
+
+In [10]: 

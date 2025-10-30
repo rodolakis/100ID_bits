@@ -1,0 +1,62 @@
+# Device configuration for demo IOCs
+# Uses actual BITS YAML syntax matching production deployments
+
+# Motors from GP IOC (gp:m1 through gp:m20)
+ophyd.EpicsMotor:
+- name: m1
+  prefix: "gp:m1"
+  labels: ["motors"]
+- name: m2
+  prefix: "gp:m2"
+  labels: ["motors"]
+- name: m3
+  prefix: "gp:m3"
+  labels: ["motors"]
+- name: sample_x
+  prefix: "gp:m4"
+  labels: ["motors", "sample"]
+- name: sample_y
+  prefix: "gp:m5"
+  labels: ["motors", "sample"]
+- name: sample_z
+  prefix: "gp:m6"
+  labels: ["motors", "sample"]
+- name: m7
+  prefix: "gp:m7"
+  labels: ["motors"]
+- name: m8
+  prefix: "gp:m8"
+  labels: ["motors"]
+
+# Scalers from GP IOC
+ophyd.scaler.ScalerCH:
+- name: scaler1
+  prefix: "gp:scaler1"
+  labels: ["detectors"]
+- name: scaler2
+  prefix: "gp:scaler2"
+  labels: ["detectors", "baseline"]
+
+# Area detector from adsim IOC
+apstools.devices.ad_creator:
+- name: simdet
+  prefix: "adsim:"
+  labels: ["detectors", "area_detectors"]
+
+# Support and monitoring devices
+# ophyd.EpicsSignalRO:
+# - name: ioc_cpu
+#   prefix: "gp:IOC_CPU_LOAD"
+#   labels: ["baseline", "monitoring"]
+# - name: ioc_memory
+#   prefix: "gp:IOC_MEM_USED"
+#   labels: ["baseline", "monitoring"]
+
+# # User calculations
+# ophyd.EpicsSignal:
+# - name: calc1
+#   prefix: "gp:userCalc1.VAL"
+#   labels: ["calculations"]
+# - name: calc2
+#   prefix: "gp:userCalc2.VAL"
+#   labels: ["calculations"]
