@@ -116,3 +116,7 @@ setup_baseline_stream(sd, oregistry, connect=False)
 from .plans.sim_plans import sim_count_plan  # noqa: E402, F401
 from .plans.sim_plans import sim_print_plan  # noqa: E402, F401
 from .plans.sim_plans import sim_rel_scan_plan  # noqa: E402, F401
+# Load custom plans
+from .plans.custom_plans import motor_characterization
+from .plans.custom_plans import sample_alignment
+from .plans.custom_plans import detector_optimization
